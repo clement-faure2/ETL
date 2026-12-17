@@ -1,0 +1,22 @@
+{
+  "connexion_dbhttp": {
+    "conn_type": "postgres",
+    "description": null,
+    "login": "postgres",
+    "password": "http",
+    "host": "dbhttp",
+    "port": 5432,
+    "schema": "dbhttp",
+    "extra": null
+  },
+  "http1": {
+    "conn_type": "http",
+    "description": null,
+    "login": null,
+    "password": null,
+    "host": "http://site_web",
+    "port": 80,
+    "schema": null,
+    "extra": "{\"srv_lookup\": null}"
+  }
+}

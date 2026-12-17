@@ -1,0 +1,20 @@
+services:
+  airflow:
+    image: apache/airflow:latest
+    container_name: airflow
+    ports:
+      - "8081:8080"
+    command: ["standalone"]
+    volumes:
+      - ./etl/dags:/opt/airflow/dags
+
+  site_web:
+    image: nginx:alpine
+    volumes:
+      - ./etl/data:/usr/share/nginx/html
+
+  dbhttp:
+    image: postgres:latest
+    environment:
+      - POSTGRES_PASSWORD=http
+      - POSTGRES_DB=dbhttp
